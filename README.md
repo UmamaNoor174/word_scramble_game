@@ -55,4 +55,3 @@ This project is part of a portfolio showcasing software development skills withi
 
 👤 **Developer**
 Umama Noor
-Program: Artificial Intelligence
